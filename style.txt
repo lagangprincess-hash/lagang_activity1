@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #18b9bd;
+    color: #fffbea;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    padding: 30px 7%;
+    background-color: #18b9bd;
+}
+
+nav a {
+    color: #fffbea;
+    font-size: 13px;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #075f60;
+}
+
+/* PAGE */
+.page {
+    min-height: 100vh;
+    padding: 20px 7% 60px;
+    background-color: #18b9bd;
+}
+
+h1 {
+    font-size: 55px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 29px;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 30px;
+    background-color: #087e78;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-white {
+    background-color: #fffbea;
+    color: #438f8e;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* HOME PAGE */
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px;
+    background-color: #109fa6;
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.home-text {
+    max-width: 460px;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.home-text h2 {
+    font-size: 29px;
+}
+
+.student {
+    font-size: 11px;
+    margin: 5px 0 22px;
+}
+
+.home-text p {
+    margin-bottom: 25px;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ABOUT PAGE */
+.about-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.about-card {
+    background-color: #109fa6;
+    padding: 18px;
+}
+
+.favorite-title {
+    display: table;
+    margin: -8px 0 12px auto;
+    padding: 8px 15px;
+    background-color: #fffbea;
+    color: #168c8d;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.about-card ul {
+    list-style: none;
+}
+
+.about-card li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* PROJECT PAGE */
+.project-content {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    text-align: center;
+}
+
+.project-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.project-card .btn {
+    margin-top: 15px;
+}
+
+/* CONTACT PAGE */
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-info .btn {
+    min-width: 260px;
+}
+
+.contact-image {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* FOOTER */
+footer {
+    padding: 18px;
+    text-align: center;
+    background-color: #087e78;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 700px) {
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+        padding: 25px 10px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .page {
+        padding: 20px 6% 45px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .home-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 18px;
+        gap: 25px;
+    }
+
+    .profile-image {
+        width: 190px;
+        height: 190px;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .button-group {
+        justify-content: center;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .project-card img {
+        height: 250px;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .contact-info {
+        align-items: center;
+    }
+
+    .contact-info .btn {
+        min-width: auto;
+        width: 100%;
+    }
+
+    .contact-image {
+        width: 210px;
+        height: 250px;
+    }
+}
